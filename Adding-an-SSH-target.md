@@ -47,37 +47,22 @@ It's not as long as the config file itself is secure. Warpgate automatically loc
 
 Add the target host to the targets list in the Warpgate config file (default: `/etc/warpgate.yaml`), for example:
 
-## Before
-
-```
+```diff
 [...]
-targets:
-  - name: web-admin
-    allow_roles:
-      - "warpgate:admin"
-    web_admin: {}
-users:
-[...]
-```
+  targets:
++   - name: my-target
++     allow_roles:
++       - "warpgate:admin"
++     ssh:
++       host: 192.168.10.20
++       username: root  # optional
++       port: 22  # optional
 
-## After
-
-```
-[...]
-targets:
-  - name: my-target
-    allow_roles:
-      - "warpgate:admin"
-    ssh:
-      host: 192.168.10.20
-      username: root  # optional
-      port: 22  # optional
-
-  - name: web-admin
-    allow_roles:
-      - "warpgate:admin"
-    web_admin: {}
-users:
+    - name: web-admin
+      allow_roles:
+        - "warpgate:admin"
+      web_admin: {}
+  users:
 [...]
 ```
 
