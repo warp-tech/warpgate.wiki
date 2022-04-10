@@ -26,36 +26,7 @@ $ warpgate setup
 ✔ Do you want to record user sessions? · yes
 ✔ Set a password for the Warpgate admin user · ********
 13:43:28  INFO Generated configuration:
----
-targets:
-  - name: web-admin
-    allow_roles:
-      - "warpgate:admin"
-    web_admin: {}
-users:
-  - username: admin
-    credentials:
-      - type: password
-        hash: "$argon2id$v=19$m=4096,t=3,p=1$QbQRMA/d2F3FwBagls5/cg$gsULLBZRqhZQSMposrggzYxlTtE9xIQe3Zkt7tbQL6g"
-    roles:
-      - "warpgate:admin"
-roles:
-  - name: "warpgate:admin"
-recordings:
-  enable: true
-  path: /var/lib/warpgate/recordings
-web_admin:
-  enable: true
-  listen: "0.0.0.0:8888"
-  certificate: /var/lib/warpgate/web-admin.certificate.pem
-  key: /var/lib/warpgate/web-admin.key.pem
-database_url: "sqlite:/var/lib/warpgate/db"
-ssh:
-  listen: "0.0.0.0:2222"
-  keys: /var/lib/warpgate/ssh-keys
-  client_key: "./client_key"
-retention: 7days
-
+[...]
 13:43:28  INFO Saved into /etc/warpgate.yaml
 13:43:28  INFO Using config: "/etc/warpgate.yaml" (users: 1, targets: 1, roles: 1)
 13:43:28  INFO Generating HTTPS certificate
@@ -67,6 +38,8 @@ retention: 7days
 13:43:28  INFO You can now start Warpgate with:
 13:43:28  INFO   warpgate --config /etc/warpgate.yaml run
 ```
+
+If you need to start over, delete or move away the config file and run `warpgate setup` again.
 
 You can now start Warpgate with `warpgate run` and the output should look like this:
 
@@ -83,3 +56,12 @@ $ warpgate run
 13:44:13  INFO Listening address=0.0.0.0:2222
 13:44:13  INFO Listening address=0.0.0.0:8888
 ```
+
+Try accessing https://<host>:8888 (note the `https://`) via a browser to confirm that the Admin UI is functional.
+
+The default username is `admin` and the password is the one you've set during setup.
+
+<img alt="image" src="https://user-images.githubusercontent.com/161476/162621369-dd9b6da9-492f-44ea-8f30-54cf94ec62fc.png">
+
+<img alt="image" src="https://user-images.githubusercontent.com/161476/162622013-a42a780b-0b68-49ce-bd57-544dc83c2bd4.png">
+
