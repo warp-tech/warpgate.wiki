@@ -9,7 +9,9 @@ chmod +x /usr/bin/warpgate
 
 # Setup
 
-Run `warpgate setup` and follow the prompts - here's what it might look like:
+Run `warpgate setup` and follow the prompts. If you want to use a non-default (`/etc/warpgate.yaml`) config path, pass it to all `warpgate` commands via `--config <path>`.
+
+Here's what it might look like:
 
 ```
 $ warpgate setup
@@ -64,4 +66,20 @@ retention: 7days
 13:43:28  INFO 
 13:43:28  INFO You can now start Warpgate with:
 13:43:28  INFO   warpgate --config /etc/warpgate.yaml run
+```
+
+You can now start Warpgate with `warpgate run` and the output should look like this:
+
+```
+$ warpgate run
+
+13:44:13  INFO Warpgate version=0.1.0
+13:44:13  INFO Using config: "/etc/warpgate.yaml" (users: 1, targets: 1, roles: 1)
+13:44:13  INFO --------------------------------------------
+13:44:13  INFO Warpgate is now running.
+13:44:13  INFO Accepting SSH connections on 0.0.0.0:2222
+13:44:13  INFO Access admin UI on https://0.0.0.0:8888
+13:44:13  INFO --------------------------------------------
+13:44:13  INFO Listening address=0.0.0.0:2222
+13:44:13  INFO Listening address=0.0.0.0:8888
 ```
