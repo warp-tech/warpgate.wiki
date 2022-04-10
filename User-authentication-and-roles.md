@@ -113,7 +113,7 @@ You can use _roles_ to grant a new user access to multiple targets at once (or a
 
 ## Granting all role members access to a target
 
-* Add the role name to the target's `allowed_roles`:
+* Add the role name to the target's `allow_roles`:
 
 ```diff
   [...]
