@@ -93,7 +93,7 @@ You can use _roles_ to grant a new user access to multiple targets at once (or a
   [...]
 ```
 
-## Assigning a role to a user:
+## Assigning a role to a user
 
 * Add the role name to the user's `roles` list:
 
