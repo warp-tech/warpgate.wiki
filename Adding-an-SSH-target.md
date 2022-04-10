@@ -2,6 +2,8 @@ This page explains the process of adding a new SSH target host to Warpgate and a
 
 # Authentication setup
 
+## Preferred: public-key auth
+
 Warpgate has its own set of SSH keys which the target host must trust in order for connections to work.
 
 You can view these keys on the _SSH_ page of the Admin UI, or via the `warpgate client-keys` CLI command:
@@ -19,6 +21,27 @@ rsa-sha2-256 AAAADHJzYS[...]
 ```
 
 The keys are listen in the order of preference. Copy one of them and paste it at the end of the `~/.ssh/authorized_hosts` file on the other side (each target host OS' user has their own `authorized_hosts` file and you will need to create it if it doesn't exist yet).
+
+## Alternative: password authentication
+
+Although not recommended, you can use a password to authenticate against a target:
+
+```diff
+  [...]
+  - name: my-switch
+    allow_roles: 
+    - warpgate:admin
+    ssh:
+      host: 192.168.10.2
+      username: cisco
++     auth:
++       password: super-secret-password
+  [...]
+```
+
+_Isn't storing plaintext passwords unsafe_? 
+
+It's not as long as the config file itself is secure. Warpgate automatically locks down the config file permissions to the bare minimum required.
 
 # Connection setup
 
@@ -105,4 +128,4 @@ While your SSH session is running, you'll be able to see its status in the Admin
 
 # Up next
 
-* [[User authentication]]
+* [[User authentication and roles]]
