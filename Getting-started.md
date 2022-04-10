@@ -65,6 +65,10 @@ The default username is `admin` and the password is the one you've set during se
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/162622013-a42a780b-0b68-49ce-bd57-544dc83c2bd4.png">
 
+# Setting up as a service
+
+On `systemd`, follow [[Installing as a systemd service]] to configure Warpgate to run as a service.
+
 # Up next
 
 * [[Adding an SSH target]]
