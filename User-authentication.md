@@ -37,6 +37,30 @@ ssh-ed25519 AAAAC...bD4I
 ```
 
 * Now add this key to the user's entry in the Warpgate config file:
+
+```diff
+  [...]
+  users:
+    - username: admin
+      credentials:
+        - type: password
+          hash: "$argon2id$v=19$m=4096,...eq6Hog"
++       - type: publickey
++         key: ssh-ed25519 AAAAC3Nz...D4I
+      roles:
+        - "warpgate:admin"
+  roles:
+  [...]
+```
+
+* Validate with `warpgate check`
+
+# Requiring multiple authentication factors
+
+Warpgate can require a client to present both a public key and a password.
+
+* Set the `require` property on the user's entry:
+
 ```diff
   [...]
   users:
@@ -52,11 +76,3 @@ ssh-ed25519 AAAAC...bD4I
   roles:
   [...]
 ```
-
-* Validate with `warpgate check`
-
-# Requiring multiple authentication factors
-
-Warpgate can require a client to present both a public key and a password.
-
-* 
