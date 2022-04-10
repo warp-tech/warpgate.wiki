@@ -76,3 +76,52 @@ Warpgate can require a client to present both a public key and a password.
   roles:
   [...]
 ```
+
+# Using roles to assign access
+
+You can use _roles_ to grant a new user access to multiple targets at once (or assign multiple users to a target).
+
+## Adding a new role
+
+* Add it to the `roles:` list:
+
+```diff
+  [...]
+  roles:
+  - name: warpgate:admin
++ - name: qa
+  [...]
+```
+
+## Assigning a role to a user:
+
+* Add the role name to the user's `roles` list:
+
+```diff
+  [...]
+  users:
+    - username: admin
+      credentials:
+        - type: password
+          hash: "$argon2id$v=19$m=4096,...eq6Hog"
+      roles:
+        - "warpgate:admin"
++       - qa
+  roles:
+  [...]
+```
+
+## Granting all role members access to a target
+
+* Add the role name to the target's `allowed_roles`:
+
+```diff
+  [...]
+  - name: my-target
+    allow_roles: 
++   - qa
+    - "warpgate:admin"
+    ssh:
+      host: 192.168.10.20
+  [...]
+```
