@@ -103,3 +103,6 @@ While your SSH session is running, you'll be able to see its status in the Admin
 
 <img width="772" alt="image" src="https://user-images.githubusercontent.com/161476/162623749-821bff26-633a-4a1a-87be-55144a507b7a.png">
 
+# Up next
+
+* [[User authentication]]
