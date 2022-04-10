@@ -61,7 +61,10 @@ Try accessing https://<host>:8888 (note the `https://`) via a browser to confirm
 
 The default username is `admin` and the password is the one you've set during setup.
 
-<img alt="image" src="https://user-images.githubusercontent.com/161476/162621369-dd9b6da9-492f-44ea-8f30-54cf94ec62fc.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/162621369-dd9b6da9-492f-44ea-8f30-54cf94ec62fc.png">
 
-<img alt="image" src="https://user-images.githubusercontent.com/161476/162622013-a42a780b-0b68-49ce-bd57-544dc83c2bd4.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/162622013-a42a780b-0b68-49ce-bd57-544dc83c2bd4.png">
 
+# Up next
+
+* [[Adding an SSH target]]
