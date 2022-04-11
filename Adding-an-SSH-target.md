@@ -39,9 +39,9 @@ Although not recommended, you can use a password to authenticate against a targe
   [...]
 ```
 
-_Isn't storing plaintext passwords unsafe_? 
-
-It's not as long as the config file itself is secure. Warpgate automatically locks down the config file permissions to the bare minimum required.
+> _Isn't storing plaintext passwords unsafe_? 
+> 
+> It's not as long as the config file itself is secure. Warpgate automatically locks down the config file permissions to the bare minimum required.
 
 # Connection setup
 
