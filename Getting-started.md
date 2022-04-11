@@ -1,6 +1,8 @@
 # Installation (prebuilt Linux binaries)
 
-* Download the binary from the [Releases](https://github.com/Eugeny/warpgate/releases) page and save it as `/usr/bin/warpgate`.
+* Download the binary and save it as `/usr/bin/warpgate`:
+  * a stable/beta release from the [Releases](https://github.com/Eugeny/warpgate/releases) page
+  * or a nightly build from https://nightly.link/Eugeny/warpgate/workflows/build/main
 * Make it executable:
 
 ```
