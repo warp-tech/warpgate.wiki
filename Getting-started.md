@@ -57,7 +57,7 @@ $ warpgate run
 13:44:13  INFO Listening address=0.0.0.0:8888
 ```
 
-Try accessing https://<host>:8888 (note the `https://`) via a browser to confirm that the Admin UI is functional.
+Try accessing `https://<host>:8888` (note the `https://`) via a browser to confirm that the Admin UI is functional.
 
 The default username is `admin` and the password is the one you've set during setup.
 
