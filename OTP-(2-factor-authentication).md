@@ -1,3 +1,7 @@
+# Nightly build only
+
+OTP is available in 0.2+ (currently nightly builds only)
+
 # Configuration 
 
 Run `warpgate generate-otp` to generate a fresh TOTP secret key:
