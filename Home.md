@@ -1,11 +1,12 @@
-Welcome to the warpgate wiki!
+Welcome to the Warpgate manual.
 
-Start here: [[Getting started]]
+## Start here
 
+* [[Getting started]]
 * [[Adding an SSH target]]
 * [[User authentication and roles]]
 
-Other topics
+## Other topics
 
 * [[Installing as a systemd service]]
 * [[OTP (2 factor authentication)]]
