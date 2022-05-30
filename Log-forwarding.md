@@ -63,4 +63,8 @@ when_full = "block"
 In the Warpgate config, set `log.send_to`:
 
 ```diff
++ log:
++   send_to: /var/run/vector-warpgate.sock
 ```
+
+and restart Warpgate.
