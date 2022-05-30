@@ -1,5 +1,7 @@
 ## Intro
 
+> This feature is available in v0.2+
+
 By default, Warpgate logs into its `stdout`, relying on `systemd`/`journald` for log management. However, you can configure it to forward logs to a local log collector through a UNIX Datagram ("UDP") socket, e.g. [Vector](https://vector.dev).
 
 ## Format
