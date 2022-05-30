@@ -1,6 +1,4 @@
-# Nightly build only
-
-OTP is available in 0.2+ (currently nightly builds only)
+> This feature is available in v0.2+
 
 # Configuration 
 
