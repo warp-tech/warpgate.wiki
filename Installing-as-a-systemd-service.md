@@ -1,7 +1,7 @@
 To add Warpgate to systemd and have it start automatically, run:
 
 ```bash
-cat <<EOF > /lib/systemd/system/warpgate.service
+cat <<EOF > /etc/systemd/system/warpgate.service
 [Unit]
 Description=Warpgate
 After=network.target
