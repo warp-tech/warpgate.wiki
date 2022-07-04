@@ -77,6 +77,25 @@ Warpgate can require a client to present both a public key and a password.
   [...]
 ```
 
+In v0.3+, you can also specify different policies for different protocols, e.g.:
+
+```diff
+[...]
+  users:
+  - username: admin
+    credentials:
+    - type: publickey
+      key: ssh-ed25519 AAAAC3Nz[...]bD4I
+    - type: otp
+      key: H6fcmPkkQ1d7Y/pDlnGvdJYeyc+xeSbDi52Lgjlf1bA=
++   require:
++     ssh: [publickey, otp]
++     http: [password, otp]
+    roles:
+    - "warpgate:admin"
+[...]
+```
+
 # Using roles to assign access
 
 You can use _roles_ to grant a new user access to multiple targets at once (or assign multiple users to a target).
