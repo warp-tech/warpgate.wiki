@@ -43,7 +43,7 @@ Validate the file with `warpgate check`. Warpgate will automatically reload the 
 
 > This feature is available in v0.3+
 
-To specify different 2FA policies for SSH and HTTP, expand the `required` field as follows:
+To specify different 2FA policies for SSH and HTTP logins, expand the `required` field as follows:
 
 ```diff
 [...]
