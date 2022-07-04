@@ -38,3 +38,27 @@ You can now add the generated config snippet to the user's configuration and set
 ```
 
 Validate the file with `warpgate check`. Warpgate will automatically reload the config file and start requiring the OTP through a keyboard-interactive authentication prompt on SSH.
+
+## Credentials policy configuration for SSH & HTTP
+
+> This feature is available in v0.3+
+
+To specify different 2FA policies for SSH and HTTP, expand the `required` field as follows:
+
+```diff
+[...]
+  users:
+  - username: admin
+    credentials:
+    - type: publickey
+      key: ssh-ed25519 AAAAC3Nz[...]bD4I
+    - type: otp
+      key: H6fcmPkkQ1d7Y/pDlnGvdJYeyc+xeSbDi52Lgjlf1bA=
+-   require: [publickey, otp]
++   require:
++     ssh: [publickey, otp]
++     http: [password, otp]
+    roles:
+    - "warpgate:admin"
+[...]
+```
