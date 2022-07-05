@@ -1,7 +1,7 @@
 # TL;DR
 
 * Image name: `ghcr.io/warp-tech/warpgate`
-* Image in the GH registry: [[https://github.com/warp-tech/warpgate/pkgs/container/warpgate]]
+* Image in the GHCR: [[https://github.com/warp-tech/warpgate/pkgs/container/warpgate]]
 * Volumes required: `/data`
 * Ports: 2222, 8888
 
