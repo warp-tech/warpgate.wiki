@@ -8,7 +8,8 @@ Warpgate has its own set of SSH keys which the target host must trust in order f
 
 You can view these keys on the _SSH_ page of the Admin UI, or via the `warpgate client-keys` CLI command:
 
-<img width="500" src="https://user-images.githubusercontent.com/161476/162622908-95990502-6e07-4b9e-bd44-b99a55c65075.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/177407816-4b055316-6a46-476b-8ad7-e00cbb173dec.png">
+
 
 ```
 $ warpgate client-keys
@@ -50,7 +51,7 @@ Add the target host to the targets list in the Warpgate config file (default: `/
 ```diff
 [...]
   targets:
-+   - name: my-target
++   - name: gitlab
 +     allow_roles:
 +       - "warpgate:admin"
 +     ssh:
@@ -74,9 +75,13 @@ $ warpgate check
 14:06:56  INFO No problems found
 ```
 
-The target should show up on the _Targets_ admin UI page: 
+The target should show up on the Warpgate homepage as well as on the _Targets_ admin UI page: 
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/162623340-456fd76b-2fdd-4e96-9130-a0bc592aab33.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/177408013-3f9c94bd-5941-445f-a316-9451f09c06cc.png">
+
+Users will be able to click the entry to obtain connection instructions:
+
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/177408219-e6b750e9-f1c4-478c-8035-44d2acb5e30e.png">
 
 # Client setup
 
@@ -84,7 +89,7 @@ Now, fire up your favorite SSH client and try connecting to Warpgate:
 
 * Host: the Warpgate host
 * Port: the Warpgate SSH port (default: 2222)
-* Username: `admin:<target-name>`, in this example: `admin:my-target`
+* Username: `admin:<target-name>`, in this example: `admin:gitlab`
 * Password: your Warpgate admin password
 
 When connecting for the first time, Warpgate will ask you to check and confirm the target host's SSH host key fingerprint (which you really should do).
@@ -92,10 +97,10 @@ When connecting for the first time, Warpgate will ask you to check and confirm t
 Here's what it looks like with OpenSSH:
 
 ```
-$ ssh admin:my-target@192.168.77.253 -p 2222
-admin:my-target@192.168.77.253's password: 
+$ ssh admin:gitlab@192.168.77.253 -p 2222
+admin:gitlab@192.168.77.253's password: 
 
- Warpgate  Selected target: my-target
+ Warpgate  Selected target: gitlab
  Warpgate  Host key (ssh-ed25519): AAAAC3[...]
  Warpgate  There is no trusted ssh-ed25519 key for this host.
  Warpgate  Trust this key? (y/n)
@@ -109,7 +114,12 @@ From this point on, you can use this as a normal SSH connection, including SFTP 
 
 While your SSH session is running, you'll be able to see its status in the Admin UI: 
 
-<img width="772" alt="image" src="https://user-images.githubusercontent.com/161476/162623749-821bff26-633a-4a1a-87be-55144a507b7a.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/177408495-80268a91-1a21-43bf-b171-2a563a322f5f.png">
+
+Click the shell session entry in the _Recordings_ section for a live view and replay of the terminal session:
+
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/177408609-8fd3dbe9-f5b2-4c16-9599-1e57d07fb03f.png">
+
 
 # Up next
 
