@@ -1,3 +1,10 @@
+# TL;DR
+
+* Image name: `ghcr.io/warp-tech/warpgate:main`
+* Image in the GH registry: [[https://github.com/warp-tech/warpgate/pkgs/container/warpgate]]
+* Volumes required: `/data`
+* Ports: 2222, 8888
+
 # Storage
 
 Warpgate will need one volume to store its configuration and database in.
