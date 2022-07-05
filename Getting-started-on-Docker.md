@@ -11,3 +11,8 @@ If you have a valid SSL certificate & key for your domain, you can now replace t
 # Running
 
 `docker run -p <host https port>:8888 -p <host ssh port>:2222 -it -v <data dir>:/data ghcr.io/warp-tech/warpgate`
+
+# Up next
+
+* [[Adding an SSH target]]
+* [[Adding an HTTP target]]
