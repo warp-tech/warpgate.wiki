@@ -63,13 +63,13 @@ $ warpgate run
 13:44:13  INFO Listening address=0.0.0.0:8888
 ```
 
-Try accessing `https://<host>:8888` (note the `https://`) via a browser to confirm that the Admin UI is functional.
+Try accessing `https://<host>:8888/@warpgate/admin` (note the `https://`) via a browser to confirm that the Admin UI is functional.
 
 The default username is `admin` and the password is the one you've set during setup.
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/162621369-dd9b6da9-492f-44ea-8f30-54cf94ec62fc.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/177408973-fd1c81bb-1a6c-4972-8ab5-d36a8131c7fb.png">
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/162622013-a42a780b-0b68-49ce-bd57-544dc83c2bd4.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/177409034-15866dd4-947e-4690-8ee6-b0c6a9e8c6db.png">
 
 # Setting up as a service
 
