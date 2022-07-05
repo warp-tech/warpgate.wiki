@@ -9,6 +9,10 @@
 chmod +x /usr/bin/warpgate
 ```
 
+# Installation (Docker)
+
+* See [[Getting started on Docker]]
+
 # Setup
 
 Run `warpgate setup` and follow the prompts. If you want to use a non-default (`/etc/warpgate.yaml`) config path, pass it to all `warpgate` commands via `--config <path>`.
