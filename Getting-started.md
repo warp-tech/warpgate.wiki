@@ -74,3 +74,4 @@ On `systemd`, follow [[Installing as a systemd service]] to configure Warpgate t
 # Up next
 
 * [[Adding an SSH target]]
+* [[Adding an HTTP target]]
