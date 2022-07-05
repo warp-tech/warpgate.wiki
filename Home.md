@@ -3,6 +3,7 @@ Welcome to the Warpgate manual.
 ## Start here
 
 * [[Getting started]]
+* [[Getting started on Docker]]
 * [[Adding an SSH target]]
 * [[Adding an HTTP target]] (v0.3+)
 * [[User authentication and roles]]
