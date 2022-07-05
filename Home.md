@@ -4,6 +4,7 @@ Welcome to the Warpgate manual.
 
 * [[Getting started]]
 * [[Adding an SSH target]]
+* [[Adding an HTTP target]] (v0.3+)
 * [[User authentication and roles]]
 
 ## Other topics
