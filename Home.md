@@ -6,6 +6,7 @@ Welcome to the Warpgate manual.
 * [[Getting started on Docker]]
 * [[Adding an SSH target]]
 * [[Adding an HTTP target]] (v0.3+)
+* [[Adding a MySQL target]] (v0.4+)
 * [[User authentication and roles]]
 
 ## Other topics
