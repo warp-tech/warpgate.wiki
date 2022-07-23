@@ -23,6 +23,8 @@ Add the target host to the targets list in the Warpgate config file (default: `/
 [...]
 ```
 
+In v0.4+, Warpgate you can also include [[Target TLS options]].
+
 Warpgate will automatically pick up any changes to the config file if it's valid, so give it a quick check:
 
 ```
