@@ -4,6 +4,8 @@
 * Key exchange: `curve25519-sha256@libssh.org`
 * Keys: `ssh-ed25519`, `ssh-rsa`, `rsa-sha2-512`, `rsa-sha2-256`
 * Compression: `zlib`, `zlib@openssh.com`
+* Tickets ✅
+* 2FA ✅
 
 # MySQL
 
@@ -14,6 +16,8 @@
 * As client: 
   * TLS optional
   * `mysql_native_password` auth ✅ 
+* Tickets ❌ 
+* 2FA ❌ 
 
 # HTTP
 
@@ -22,3 +26,5 @@
 * TLS ✅ (as server: forced)
 * Websockets ✅
 * SSE ❌ 
+* Tickets ✅
+* 2FA ✅
