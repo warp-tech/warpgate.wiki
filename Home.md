@@ -13,4 +13,6 @@ Welcome to the Warpgate manual.
 
 * [[Installing as a systemd service]]
 * [[OTP (2 factor authentication)]]
+* [[Protocol support]]
 * [[Log forwarding]]
+* [[Target TLS options]]
