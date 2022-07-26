@@ -9,8 +9,9 @@
 
 # MySQL
 
-* MySQL text protocol (prepared statements are not supported)
+* MySQL text protocol only (prepared statements are not supported)
 * As server:
+  * Identifies itself as MySQL 8.0
   * TLS ✅ (forced)
   * `mysql_clear_password` auth ✅ 
 * As client: 
