@@ -10,8 +10,10 @@
 # MySQL
 
 * MySQL text protocol only (prepared statements are not supported)
+* No MariaDB protocol extensions (such as query progressbars).
 * As server:
   * Identifies itself as MySQL 8.0
+    * (meaning you can use MySQL Workbench even if the target is a MariaDB)
   * TLS ✅ (forced)
   * `mysql_clear_password` auth ✅ 
 * As client: 
