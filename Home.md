@@ -1,4 +1,4 @@
-Welcome to the Warpgate manual.
+<img src="https://raw.githubusercontent.com/warp-tech/warpgate/main/warpgate-web/public/assets/logo.svg" width="100" />
 
 ## Start here
 
