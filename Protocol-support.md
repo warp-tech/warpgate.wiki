@@ -15,9 +15,9 @@
   * Identifies itself as MySQL 8.0
     * (meaning you can use MySQL Workbench even if the target is a MariaDB)
   * TLS ✅ (forced)
-  * `mysql_clear_password` auth ✅ 
+  * `mysql_clear_password` auth over TLS 
 * As client: 
-  * TLS optional
+  * TLS ✅ (optional)
   * `mysql_native_password` auth ✅ 
 * Tickets ❌ 
 * 2FA ❌ 
