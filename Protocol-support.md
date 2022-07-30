@@ -29,5 +29,5 @@
 * TLS ✅ (as server: forced)
 * Websockets ✅
 * SSE ❌ 
-* Tickets ❌ 
+* Tickets ✅ (v0.5+)
 * 2FA ✅
