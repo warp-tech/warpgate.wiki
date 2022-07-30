@@ -13,6 +13,7 @@
 
 * [[Installing as a systemd service]]
 * [[OTP (2 factor authentication)]]
+* [[Using tickets]]
 * [[Protocol support]]
 * [[Log forwarding]]
 * [[Target TLS options]]
