@@ -5,15 +5,15 @@
 * [[Getting started]]
 * [[Getting started on Docker]]
 * [[Adding an SSH target]]
-* [[Adding an HTTP target]] (v0.3+)
-* [[Adding a MySQL target]] (v0.4+)
+* [[Adding an HTTP target]] 
+* [[Adding a MySQL target]] 
 * [[User authentication and roles]]
 
 ## Authentication
 
 * [[OTP (2 factor authentication)]]
 * [[Using tickets]]
-* [[SSO Authentication]]
+* [[SSO Authentication]] (v0.5+)
 
 ## Other topics
 
