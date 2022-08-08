@@ -126,3 +126,15 @@ Here, we've also set SSO to be the only required login credential for HTTP auth,
 
 With the config file updated, run `warpgate check` to verify it. 
 
+```
+❯ ssh cwilde:tnt@warpgate.acme.inc -p 2222   
+----------------------------------------------------------------
+Warpgate authentication: please open https://warpgate.acme.inc:8888/@warpgate#/login/31282192-ad29-4fa7-bdc2-5b481d531e58 in your browser
+----------------------------------------------------------------
+
+(cwilde:tnt@warpgate.acme.inc) Press Enter when done: 
+```
+
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/183523588-1d77bd16-dbc0-4b6a-95bf-16a1a64d0aca.png">
+
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/183523841-5814116c-8574-45fa-9d04-094c28d5cf0b.png">
