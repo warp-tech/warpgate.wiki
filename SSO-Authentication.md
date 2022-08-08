@@ -39,6 +39,8 @@ Okta provides excellent guides on registering an app with various providers:
 * [GitLab](https://developer.okta.com/docs/guides/social-login/gitlab/main/#create-an-app-at-the-identity-provider)
 * [Microsoft Azure](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app)
 
+### Adding credentials to the config file
+
 With a _Client ID_ and a _Client Secret_ in hand, you can add these to the Warpgate config file:
 
 #### Google
@@ -85,16 +87,42 @@ external_host: warpgate.acme.inc:8888
 
 #### Custom
 
+
 ```diff
 external_host: warpgate.acme.inc:8888
 
 + sso_providers:
-+ - name: azure
++ - name: custom
++   label: ACME SSO
 +   provider:
-+     type: azure
++     type: custom
 +     client_id: 123...
 +     client_secret: ABC...
-+     tenant: XYZ...
++     issuer_url: https://sso.acme.inc,
++     scopes: ["email"],
 ```
 
+### Requiring SSO for a user
+
+Users are linked to their SSO accounts based on their email. If the SSO provider advertises email verification status, Warpgate will require the email to be verified.
+
+To link a user to SSO add a new `credentials` entry:
+
+```diff
+  users:
+  - username: cwilde
+    credentials:
+    ... 
++   - type: sso
++     email: c.wilde@acme.in
++   require:
++     http: [sso]
++     ssh: [web]
+```
+
+Here, we've also set SSO to be the only required login credential for HTTP auth, and have set SSH to use out-of-band web authentication.
+
+> `web` (OOB web authentication) means that Warpgate will send a login link to the SSH client and will wait for the user to authenticate themselves in a browser. The auth requirements will be the same as set for the `http` protocol. 
+
 With the config file updated, run `warpgate check` to verify it. 
+
