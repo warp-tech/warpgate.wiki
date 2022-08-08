@@ -9,11 +9,15 @@
 * [[Adding a MySQL target]] (v0.4+)
 * [[User authentication and roles]]
 
+## Authentication
+
+* [[OTP (2 factor authentication)]]
+* [[Using tickets]]
+* [[SSO Authentication]]
+
 ## Other topics
 
 * [[Installing as a systemd service]]
-* [[OTP (2 factor authentication)]]
-* [[Using tickets]]
 * [[Protocol support]]
 * [[Log forwarding]]
 * [[Target TLS options]]
