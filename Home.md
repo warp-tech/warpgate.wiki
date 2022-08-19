@@ -18,6 +18,7 @@
 ## Other topics
 
 * [[Installing as a systemd service]]
+* [[Chaining Warpgates together]]
+* [[Target TLS options]]
 * [[Protocol support]]
 * [[Log forwarding]]
-* [[Target TLS options]]
