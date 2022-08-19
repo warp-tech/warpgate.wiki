@@ -24,7 +24,7 @@ rsa-sha2-256 AAAADHJzYS1zaGEyLTI1Ngxxxx
 ```diff
   users:
 +   - username: wg-jump
-+     roles: ['warpgate:admin']  # Note that we're adding the user to the admin group for simplicity here
++     roles: ['warpgate:admin']  # Note that we're giving the user the admin role for simplicity here
 +     credentials:
 +       - type: publickey
 +         key: ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAxxxx+3RBsT5
