@@ -53,7 +53,7 @@ rsa-sha2-256 AAAADHJzYS1zaGEyLTI1Ngxxxx
 
 * Add the targets on the inner network again, using the inner Warpgate's address and port, as well as the Warpgate-style username:
 
-```
+```diff
   targets
 +   - name: internal-server
 +     allow_roles: ['warpgate:admin']
