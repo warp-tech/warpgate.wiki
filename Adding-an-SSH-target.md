@@ -25,20 +25,7 @@ The keys are listed in the order of preference. Copy one of them and paste it at
 
 ## Alternative: password authentication
 
-Although not recommended, you can use a password to authenticate against a target:
-
-```diff
-  [...]
-  - name: my-switch
-    allow_roles: 
-    - warpgate:admin
-    ssh:
-      host: 192.168.10.2
-      username: cisco
-+     auth:
-+       password: super-secret-password
-  [...]
-```
+Although not recommended, you can use a password to authenticate against a target instead.
 
 > _Isn't storing plaintext passwords unsafe_? 
 > 
@@ -46,42 +33,21 @@ Although not recommended, you can use a password to authenticate against a targe
 
 # Connection setup
 
-Add the target host to the targets list in the Warpgate config file (default: `/etc/warpgate.yaml`), for example:
+Log into the Warpgate admin UI at `https://<warpgate>:<port>/@warpgate/admin` and navigate to `Config` > `Targets` > `Add target` and give the new target a name:
 
-```diff
-[...]
-  targets:
-+   - name: gitlab
-+     allow_roles:
-+       - "warpgate:admin"
-+     ssh:
-+       host: 192.168.10.20
-+       username: root  # optional
-+       port: 22  # optional
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/189963201-e1acde8a-33e9-48d7-b9b2-691f961f23e1.png">
 
-    - name: web-admin
-      allow_roles:
-        - "warpgate:admin"
-      web_admin: {}
-  users:
-[...]
-```
+Fill out the connection and authentication info and click `Update configuration`, for example:
 
-Warpgate will automatically pick up any changes to the config file if it's valid, so give it a quick check:
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/189963475-2a4f2a4c-a2ce-4525-abe9-57acc23940d6.png">
 
-```
-$ warpgate check
-14:06:56  INFO Using config: "/etc/warpgate.yaml" (users: 1, targets: 2, roles: 1)
-14:06:56  INFO No problems found
-```
+The target should show up on the Warpgate homepage for users that are allowed to access it: 
 
-The target should show up on the Warpgate homepage as well as on the _Targets_ admin UI page: 
-
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/177408013-3f9c94bd-5941-445f-a316-9451f09c06cc.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/189963668-da83da12-c128-4e81-b44b-4e1b6f3a9175.png">
 
 Users will be able to click the entry to obtain connection instructions:
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/177408219-e6b750e9-f1c4-478c-8035-44d2acb5e30e.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/189963704-7d5796e8-4152-47db-bd62-2017e8bfef0d.png">
 
 # Client setup
 
@@ -97,10 +63,10 @@ When connecting for the first time, Warpgate will ask you to check and confirm t
 Here's what it looks like with OpenSSH:
 
 ```
-$ ssh admin:gitlab@192.168.77.253 -p 2222
+$ ssh admin:vm1@192.168.77.253 -p 2222
 admin:gitlab@192.168.77.253's password: 
 
- Warpgate  Selected target: gitlab
+ Warpgate  Selected target: vm1
  Warpgate  Host key (ssh-ed25519): AAAAC3[...]
  Warpgate  There is no trusted ssh-ed25519 key for this host.
  Warpgate  Trust this key? (y/n)
@@ -114,7 +80,7 @@ From this point on, you can use this as a normal SSH connection, including SFTP 
 
 While your SSH session is running, you'll be able to see its status in the Admin UI: 
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/177408495-80268a91-1a21-43bf-b171-2a563a322f5f.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/189964736-37ff8ad7-0914-49e5-b6ad-294842523a19.png">
 
 Click the shell session entry in the _Recordings_ section for a live view and replay of the terminal session:
 
