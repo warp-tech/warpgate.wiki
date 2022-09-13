@@ -106,26 +106,13 @@ external_host: warpgate.acme.inc:8888
 
 Users are linked to their SSO accounts based on their email. If the SSO provider advertises email verification status, Warpgate will require the email to be verified.
 
-To link a user to SSO add a new `credentials` entry:
+To link a user to SSO, click `Add SSO` in the credentials section, and then (optionally) set SSO as the only accepted credential type for HTTP connections.
 
-```diff
-  users:
-  - username: cwilde
-    credentials:
-    ... 
-+   - type: sso
-+     provider: azure
-+     email: c.wilde@acme.in
-+   require:
-+     http: [sso]
-+     ssh: [web]
-```
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/190000668-6b971260-ab9d-492c-9ad4-736cd2947c36.png">
 
-Here, we've also set SSO to be the only required login credential for HTTP auth, and have set SSH to use out-of-band web authentication. You can omit the `provider` key if there's only one provider, or if you don't care which provider confirms the user's e-mail.
+Here, we've also set SSO to be the only allowed login credential for HTTP auth, and have set SSH to use out-of-band web authentication. 
 
-> `web` (OOB web authentication) means that Warpgate will send a login link to the SSH client and will wait for the user to authenticate themselves in a browser. The auth requirements will be the same as set for the `http` protocol. 
-
-With the config file updated, run `warpgate check` to verify it. 
+> `In-browser auth` (OOB web authentication) means that Warpgate will send a login link to the SSH client and will wait for the user to authenticate themselves in a browser. The auth requirements will be the same as set for the `http` protocol. 
 
 ```
 ❯ ssh cwilde:tnt@warpgate.acme.inc -p 2222   
