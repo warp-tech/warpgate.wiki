@@ -43,7 +43,7 @@ You can now use any MySQL/MariaDB client applications to connect through Warpgat
 
 * Host: the Warpgate host
 * Port: the Warpgate MySQL port (default: 33306)
-* Username: `admin#<target-name>` or `admin:<target-name>`, in this example: `admin#db`
+* Username: `admin#<target-name>` or `admin:<target-name>`, in this example: `admin#db1`
 * Password: your Warpgate admin password
 * TLS: enabled
 * Cleartext password authentication: allowed
