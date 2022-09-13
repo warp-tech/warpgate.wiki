@@ -2,31 +2,9 @@ In the [previous example](Adding-an-SSH-target), we've reused the Warpgate's `ad
 
 # Changing a user's password
 
-* Generate a new password hash by running `warpgate hash`:
+[Log into the Warpgate admin UI](https://github.com/warp-tech/warpgate/wiki/Accessing-the-admin-UI) and navigate to `Config` > `Users` > `admin` and click `Change` next to the password credential: 
 
-```
-$ warpgate hash
-✔ Password to be hashed · ********
-$argon2id$v=19$m=4096,t=3,p=1$TTUpgSH9+kCF5IEmgFHQOw$i68/xlyobdKwlpH6Ij8FJ/0RzGVmZvNQhISNlHOPQX8
-```
-
-_(it can also run in unattended mode: `echo -n 123 | warpgate hash`)_
-
-* Copy the hash (e.g.: `$argon2id$v=19$m=4096,t=3,p=1$TTUpgSH9+kCF5IEmgFHQOw$i68/xlyobdKwlpH6Ij8FJ/0RzGVmZvNQhISNlHOPQX8`) and replace it in the user's entry in the Warpgate config file:
-
-```diff
-  users:
-    - username: admin
-      credentials:
-        - type: password
--         hash: "$argon2id$v=19$m=4096,t=3,p=1$59TZnCPSbNg1jL9yAx45bg$UG77LJ9zOYo+elLYmP7D+mGZGexHo0dORYEXueq6Hog"
-+         hash: "$argon2id$v=19$m=4096,t=3,p=1$TTUpgSH9+kCF5IEmgFHQOw$i68/xlyobdKwlpH6Ij8FJ/0RzGVmZvNQhISNlHOPQX8"
-      roles:
-        - "warpgate:admin"
-```
-
-* Validate with `warpgate check`.
-* Reminder: Warpgate will automatically pick up any changes to the config file as long as it's valid.
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/189997150-7cfb9721-69e0-4083-b2a8-5c06d92f2282.png">
 
 # Adding a public key for a user
 
@@ -36,111 +14,21 @@ _(it can also run in unattended mode: `echo -n 123 | warpgate hash`)_
 ssh-ed25519 AAAAC...bD4I
 ```
 
-* Now add this key to the user's entry in the Warpgate config file:
+* Click `Add public key` and paste it:
 
-```diff
-  [...]
-  users:
-    - username: admin
-      credentials:
-        - type: password
-          hash: "$argon2id$v=19$m=4096,...eq6Hog"
-+       - type: publickey
-+         key: ssh-ed25519 AAAAC3Nz...D4I
-      roles:
-        - "warpgate:admin"
-  roles:
-  [...]
-```
-
-* Validate with `warpgate check`
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/189997284-273478eb-634e-4cc9-8ad8-5d9d2a5f8df4.png">
 
 # Requiring multiple authentication factors
 
 Warpgate can require a client to present both a public key and a password.
 
-* Set the `require` property on the user's entry:
+* In the `Auth policy` > `SSH` section, uncheck `Any credential` and select both `Password` and `Key`:
 
-```diff
-  [...]
-  users:
-    - username: admin
-      credentials:
-        - type: password
-          hash: "$argon2id$v=19$m=4096,...eq6Hog"
-        - type: publickey
-          key: ssh-ed25519 AAAAC3Nz...D4I
-+     require: [publickey, password]
-      roles:
-        - "warpgate:admin"
-  roles:
-  [...]
-```
-
-In v0.3+, you can also specify different policies for different protocols, e.g.:
-
-```diff
-[...]
-  users:
-  - username: admin
-    credentials:
-    - type: publickey
-      key: ssh-ed25519 AAAAC3Nz[...]bD4I
-    - type: otp
-      key: H6fcmPkkQ1d7Y/pDlnGvdJYeyc+xeSbDi52Lgjlf1bA=
-+   require:
-+     ssh: [publickey, otp]
-+     http: [password, otp]
-    roles:
-    - "warpgate:admin"
-[...]
-```
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/189997437-8cba652c-7ff4-43f4-83fc-9ec6492ab351.png">
 
 # Using roles to assign access
 
-You can use _roles_ to grant a new user access to multiple targets at once (or assign multiple users to a target).
+You can use _roles_ to grant a new user access to multiple targets at once (or assign multiple users to a target). 
 
-## Adding a new role
-
-* Add it to the `roles:` list:
-
-```diff
-  [...]
-  roles:
-  - name: warpgate:admin
-+ - name: qa
-  [...]
-```
-
-## Assigning a role to a user
-
-* Add the role name to the user's `roles` list:
-
-```diff
-  [...]
-  users:
-    - username: admin
-      credentials:
-        - type: password
-          hash: "$argon2id$v=19$m=4096,...eq6Hog"
-      roles:
-        - "warpgate:admin"
-+       - qa
-  roles:
-  [...]
-```
-
-## Granting all role members access to a target
-
-* Add the role name to the target's `allow_roles`:
-
-```diff
-  [...]
-  - name: my-target
-    allow_roles: 
-+   - qa
-    - "warpgate:admin"
-    ssh:
-      host: 192.168.10.20
-  [...]
-```
+* Create and remove roles under `Config` > `Roles`.
+* Assign roles to users and targets on their respective configuration pages.
