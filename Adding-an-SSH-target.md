@@ -33,7 +33,7 @@ Although not recommended, you can use a password to authenticate against a targe
 
 # Connection setup
 
-Log into the Warpgate admin UI at `https://<warpgate>:<port>/@warpgate/admin` and navigate to `Config` > `Targets` > `Add target` and give the new target a name:
+[Log into the Warpgate admin UI](https://github.com/warp-tech/warpgate/wiki/Accessing-the-admin-UI) and navigate to `Config` > `Targets` > `Add target` and give the new target a name:
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/189963201-e1acde8a-33e9-48d7-b9b2-691f961f23e1.png">
 
