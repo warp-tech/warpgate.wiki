@@ -55,7 +55,7 @@ Now, fire up your favorite SSH client and try connecting to Warpgate:
 
 * Host: the Warpgate host
 * Port: the Warpgate SSH port (default: 2222)
-* Username: `admin:<target-name>`, in this example: `admin:gitlab`
+* Username: `admin:<target-name>`, in this example: `admin:vm1`
 * Password: your Warpgate admin password
 
 When connecting for the first time, Warpgate will ask you to check and confirm the target host's SSH host key fingerprint (which you really should do).
@@ -64,7 +64,7 @@ Here's what it looks like with OpenSSH:
 
 ```
 $ ssh admin:vm1@192.168.77.253 -p 2222
-admin:gitlab@192.168.77.253's password: 
+admin:vm1@192.168.77.253's password: 
 
  Warpgate  Selected target: vm1
  Warpgate  Host key (ssh-ed25519): AAAAC3[...]
