@@ -22,7 +22,7 @@ Here's what it might look like:
 ```
 $ warpgate setup
 
-13:43:10  INFO Welcome to Warpgate 0.1.0
+13:43:10  INFO Welcome to Warpgate 0.6.0
 13:43:10  INFO Let's do some basic setup first.
 13:43:10  INFO The new config will be written in /etc/warpgate.yaml.
 13:43:10  INFO * Paths can be either absolute or relative to /etc.
@@ -52,7 +52,7 @@ You can now start Warpgate with `warpgate run` and the output should look like t
 ```
 $ warpgate run
 
-13:44:13  INFO Warpgate version=0.1.0
+13:44:13  INFO Warpgate version=0.6.0
 13:44:13  INFO Using config: "/etc/warpgate.yaml" (users: 1, targets: 1, roles: 1)
 13:44:13  INFO --------------------------------------------
 13:44:13  INFO Warpgate is now running.
