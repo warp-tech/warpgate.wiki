@@ -108,7 +108,7 @@ Users are linked to their SSO accounts based on their email. If the SSO provider
 
 To link a user to SSO, click `Add SSO` in the credentials section, and then (optionally) set SSO as the only accepted credential type for HTTP connections.
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/190000668-6b971260-ab9d-492c-9ad4-736cd2947c36.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/190000970-70a63709-7cf3-41a9-a445-ef18b21690d0.png">
 
 Here, we've also set SSO to be the only allowed login credential for HTTP auth, and have set SSH to use out-of-band web authentication. 
 
