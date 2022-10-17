@@ -17,6 +17,9 @@ chmod +x /usr/bin/warpgate
 
 Run `warpgate setup` and follow the prompts. If you want to use a non-default (`/etc/warpgate.yaml`) config path, pass it to all `warpgate` commands via `--config <path>`.
 
+> **Note**
+> There's also a non-interactive setup mode available (v0.7+) - check out `warpgate unattended-setup --help`
+
 Here's what it might look like:
 
 ```
