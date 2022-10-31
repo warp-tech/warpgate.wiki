@@ -21,3 +21,4 @@
 * [[Chaining Warpgates together]]
 * [[Protocol support]]
 * [[Log forwarding]]
+* [[Warpgate behind a reverse proxy]]
