@@ -57,20 +57,6 @@ external_host: warpgate.acme.inc:8888
 +     client_secret: ABC...
 ```
 
-#### Apple
-
-```diff
-external_host: warpgate.acme.inc:8888
-
-+ sso_providers:
-+ - name: apple
-+   label: Apple ID
-+   provider:
-+     type: apple
-+     client_id: 1234...
-+     client_secret: ABC...
-```
-
 #### Microsoft Azure
 
 ```diff
@@ -83,6 +69,24 @@ external_host: warpgate.acme.inc:8888
 +     client_id: 123...
 +     client_secret: ABC...
 +     tenant: XYZ...
+```
+
+
+#### Apple (⚠️ v0.6.6+)
+
+```diff
+external_host: warpgate.acme.inc:8888
+
++ sso_providers:
++ - name: apple
++   label: Apple ID
++   provider:
++     type: apple
++     team_id: ABC...  # your Apple Team ID
++     client_id: com.warpgate.test  # your Service ID (not the App ID!)
++     key_id: ABC...  # the ID of the key you've created
++     client_secret: ABC...  # Base64 encoded contents of the .p8 private key file you've got from Apple
+
 ```
 
 #### Custom
