@@ -17,6 +17,8 @@ chmod +x /usr/bin/warpgate
 
 Run `warpgate setup` and follow the prompts. If you want to use a non-default (`/etc/warpgate.yaml`) config path, pass it to all `warpgate` commands via `--config <path>`.
 
+To use an external database (MySQL or PostgreSQL) instead of the built-in SQLite, add `--database-url mysql://...` or `--database-url postgres://...`.
+
 > **Note**
 > There's also a non-interactive setup mode available (v0.7+) - check out `warpgate unattended-setup --help`
 
