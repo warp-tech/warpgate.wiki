@@ -15,13 +15,13 @@ You can view these keys on the _SSH_ page of the Admin UI, or via the `warpgate 
 $ warpgate client-keys
 13:59:41  INFO Using config: "/etc/warpgate.yaml" (users: 1, targets: 2, roles: 1)
 Warpgate SSH client keys:
-(add these to your target's authorized_hosts file)
+(add these to your target's authorized_keys file)
 
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINt47WEjoLc62RyZkSD5IDkyLjdgq2Kbq+UaM+3RBsT5
 rsa-sha2-256 AAAADHJzYS[...]
 ```
 
-The keys are listed in the order of preference. Copy one of them and paste it at the end of the `~/.ssh/authorized_hosts` file on the other side (each target host OS' user has their own `authorized_hosts` file and you will need to create it if it doesn't exist yet).
+The keys are listed in the order of preference. Copy one of them and paste it at the end of the `~/.ssh/authorized_keys` file on the other side (each target host OS' user has their own `authorized_keys` file and you will need to create it if it doesn't exist yet).
 
 ## Alternative: password authentication
 
