@@ -15,7 +15,7 @@
 
 ### Storage
 
-Warpgate will need one volume to store its configuration and database in.
+The Warpgate image requires one volume to store its configuration and database in, mounted at `/data`.
 
 ### Setup
 
