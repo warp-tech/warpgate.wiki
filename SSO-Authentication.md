@@ -131,7 +131,7 @@ Warpgate authentication: please open https://warpgate.acme.inc:8888/@warpgate#/l
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/183523841-5814116c-8574-45fa-9d04-094c28d5cf0b.png">
 
-## Setting roles via SSO
+## Setting roles via SSO (⚠️ v0.10+)
 
 With `custom` type OIDC providers, Warpgate can also sync the user's role memberships when they log in.
 
