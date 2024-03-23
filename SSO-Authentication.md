@@ -130,3 +130,25 @@ Warpgate authentication: please open https://warpgate.acme.inc:8888/@warpgate#/l
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/183523588-1d77bd16-dbc0-4b6a-95bf-16a1a64d0aca.png">
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/183523841-5814116c-8574-45fa-9d04-094c28d5cf0b.png">
+
+## Setting roles via SSO
+
+With `custom` type OIDC providers, Warpgate can also sync the user's role memberships when they log in.
+
+For that, your OIDC provider must provide a `warpgate_roles` OIDC claim (a JSON array of role names). By default, Warpgate will use these names as-is and completely overwrite the user's memberships.
+
+You can also set `role_mappings` in the provider's configuration to explicitly map claim values to role names. In this case, only the roles mentioned here will be synced SSO, and the memberships in other roles won't be affected. For example:
+
+```yaml
+- name: oidc-custom
+  label: Custom SSO
+  provider:
+    type: custom
+    client_id: ...
+    client_secret: ...
+    issuer_url: ...
+    scopes: []
+    role_mappings:
+      'QA group': 'qa'
+      Admins: 'warpgate:admin'
+```
