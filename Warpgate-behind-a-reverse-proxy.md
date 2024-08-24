@@ -1,7 +1,7 @@
 Warpgate doesn't need any specific configuration except in the following case:
 
 * When using **single sign-on**, make sure your reverse proxy supplies the correct `Host` and `X-Forwarded-Proto` headers - this allows Warpgate to construct correct redirect URLs.
-* Set `http.trust_x_forwarded_for` to `true` in the config file.
+* Set `http.trust_x_forwarded_headers` to `true` in the config file.
 
 
 Example for NGINX:
