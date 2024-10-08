@@ -7,6 +7,7 @@
 * [[Adding an SSH target]]
 * [[Adding an HTTP target]] 
 * [[Adding a MySQL target]] 
+* [[Adding a PostgreSQL target]]
 * [[User authentication and roles]]
 
 ## Authentication
