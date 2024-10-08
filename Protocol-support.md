@@ -19,7 +19,21 @@
 * As client: 
   * TLS ✅ (optional)
   * `mysql_native_password` auth ✅ 
-* Tickets ❌ 
+* Tickets ✅ 
+* 2FA ❌ 
+
+# PostgreSQL
+
+* As server:
+  * TLS ✅ (forced)
+  * `password` cleartext auth over TLS 
+  * `sha256-scram` auth ❌  
+* As client: 
+  * TLS ✅ (optional)
+  * `password` auth ✅ 
+  * `md5` auth ✅ 
+  * `sha256-scram` auth ✅ 
+* Tickets ✅  
 * 2FA ❌ 
 
 # HTTP
