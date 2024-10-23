@@ -14,7 +14,7 @@ OIDC providers include, but are not limited to:
 
 # Configuration
 
-## External host setting
+## External host setting (before v0.12)
 
 To use SSO, Warpgate needs to know what its external hostname is. It'll try its best to figure it out based on the client's request, but it's better if you set it explicitly via the top-level `external_host` config option:
 
@@ -23,6 +23,8 @@ To use SSO, Warpgate needs to know what its external hostname is. It'll try its 
 ```
 
 > `external_host` can include a port as well
+
+Starting with v0.12, Warpgate uses the `Host` header to determine the external host.
 
 ## SSO Providers
 
