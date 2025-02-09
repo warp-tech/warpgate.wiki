@@ -105,7 +105,7 @@ external_host: warpgate.acme.inc:8888
 +     client_id: 123...
 +     client_secret: ABC...
 +     issuer_url: https://sso.acme.inc
-+     scopes: ["email"],
++     scopes: ["email"]
 ```
 
 ### Automatically creating users (v0.14+)
