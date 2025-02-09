@@ -110,7 +110,7 @@ external_host: warpgate.acme.inc:8888
 
 ### Automatically creating users (v0.14+)
 
-Warpgate can automatically create users for new SSO logins.
+Warpgate can automatically create users for new SSO logins. The SSO server has to provide the `preferred_username` OIDC claim for this to work.
 
 ```diff
   sso_providers:
