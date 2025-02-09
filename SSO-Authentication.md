@@ -104,8 +104,21 @@ external_host: warpgate.acme.inc:8888
 +     type: custom
 +     client_id: 123...
 +     client_secret: ABC...
-+     issuer_url: https://sso.acme.inc,
++     issuer_url: https://sso.acme.inc
 +     scopes: ["email"],
+```
+
+### Automatically creating users (v0.14+)
+
+Warpgate can automatically create users for new SSO logins.
+
+```diff
+  sso_providers:
+  - name: custom
+    label: ACME SSO
++   auto_create_users: true
+    provider:
+  ...
 ```
 
 ### Requiring SSO for a user
