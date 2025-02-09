@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/warp-tech/warpgate/main/warpgate-web/public/assets/logo.svg" width="100" />
+<img src="https://raw.githubusercontent.com/warp-tech/warpgate/main/.github/readme/brand-dark.svg" width="300" />
 
 ## Start here
 
