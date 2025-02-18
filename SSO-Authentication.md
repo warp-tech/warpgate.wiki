@@ -125,7 +125,7 @@ Normally, the OIDC provider should issue a token that is only valid for Warpgate
     ...
 ``` 
 
-* Fully ignore any additional audiences in the token:
+* Fully ignore any additional audiences in the token (v0.14+):
 
 ```diff
   sso_providers:
