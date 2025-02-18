@@ -108,6 +108,34 @@ external_host: warpgate.acme.inc:8888
 +     scopes: ["email"]
 ```
 
+### OIDC audience verification
+
+Normally, the OIDC provider should issue a token that is only valid for Warpgate itself. If this is not possible, you have two options:
+
+* Explicitly whitelist additional trusted audiences:
+
+```diff
+  sso_providers:
+  - name: custom
+    label: ACME SSO
++   additional_trusted_audiences:
++   - one
++   - two
+    provider:
+    ...
+``` 
+
+* Fully ignore any additional audiences in the token:
+
+```diff
+  sso_providers:
+  - name: custom
+    label: ACME SSO
++   trust_unknown_audiences: true
+    provider:
+    ...
+``` 
+
 ### Automatically creating users (v0.14+)
 
 Warpgate can automatically create users for new SSO logins. The SSO server has to provide the `preferred_username` OIDC claim for this to work.
@@ -118,7 +146,7 @@ Warpgate can automatically create users for new SSO logins. The SSO server has t
     label: ACME SSO
 +   auto_create_users: true
     provider:
-  ...
+    ...
 ```
 
 ### Requiring SSO for a user
