@@ -125,7 +125,7 @@ Normally, the OIDC provider should issue a token that is only valid for Warpgate
     ...
 ``` 
 
-* Fully ignore any additional audiences in the token (v0.14+):
+* Fully ignore any additional audiences in the token (v0.13+):
 
 ```diff
   sso_providers:
@@ -136,7 +136,7 @@ Normally, the OIDC provider should issue a token that is only valid for Warpgate
     ...
 ``` 
 
-### Automatically creating users (v0.14+)
+### Automatically creating users (v0.13+)
 
 Warpgate can automatically create users for new SSO logins. The SSO server has to provide the `preferred_username` OIDC claim for this to work.
 
