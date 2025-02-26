@@ -23,19 +23,19 @@ You can reuse the same certificate and key that are used for the HTTP listener.
 
 [Log into the Warpgate admin UI](https://github.com/warp-tech/warpgate/wiki/Accessing-the-admin-UI) and navigate to `Config` > `Targets` > `Add target` and give the new MySQL target a name:
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/189996361-ca2f0433-feae-440b-a8ae-52c6459fb913.png">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/6713615e-3777-4882-a9bc-df2d7109ec53">
 
 Fill out the configuration:
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/189996487-179ed3d1-b5b6-4ed2-b1ff-8d11579fbfaf.png">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/e2dbc2b0-7ff3-4fcc-87c2-41b9101c97e4">
 
 The target should show up on the Warpgate's homepage:
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/189996603-aec40b1d-e876-4dee-931b-a5e09c04b2d3.png">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/deb0af5b-ec4a-46ff-bd76-4339af3d1ba9">
 
 Users will be able to click the entry to obtain connection instructions:
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/189996623-2823f11f-e1f4-4d3d-9edf-312d1c6d15a6.png">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/eeeb7a42-b1dd-45e4-9290-cd3d527e01d7">
 
 # Client setup
 
@@ -52,7 +52,7 @@ If your client uses a database URL, use: `mysql://<username>#<target>:<password>
 
 While your MySQL session is running, you'll be able to see its status in the Admin UI, including the query log: 
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/179948103-7d7f84f7-68a0-40c3-be1c-60892a7f0ace.png">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/993f464a-8bf3-4c47-b1d6-c60d06cb6501">
 
 
 # Up next
