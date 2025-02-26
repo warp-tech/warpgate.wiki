@@ -2,9 +2,11 @@ In the [previous example](Adding-an-SSH-target), we've reused the Warpgate's `ad
 
 # Changing a user's password
 
-[Log into the Warpgate admin UI](https://github.com/warp-tech/warpgate/wiki/Accessing-the-admin-UI) and navigate to `Config` > `Users` > `admin` and click `Change` next to the password credential: 
+[Log into the Warpgate admin UI](https://github.com/warp-tech/warpgate/wiki/Accessing-the-admin-UI) and navigate to `Config` > `Users` > `admin`, delete the old password and click `Add password` to add a new one. 
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/189997150-7cfb9721-69e0-4083-b2a8-5c06d92f2282.png">
+
+Users can also manage their own password by clicking their username in the top right corner. This can be globally disabled via `Config` > `Global parameter`.
 
 # Adding a public key for a user
 
