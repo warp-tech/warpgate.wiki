@@ -72,9 +72,9 @@ Try accessing `https://<host>:8888/@warpgate/admin` (note the `https://`) via a 
 
 The default username is `admin` and the password is the one you've set during setup.
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/177408973-fd1c81bb-1a6c-4972-8ab5-d36a8131c7fb.png">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/1c66207b-c32b-4516-bd39-801abef3ff08">
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/177409034-15866dd4-947e-4690-8ee6-b0c6a9e8c6db.png">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/cdbe10d8-2b0e-481b-8e44-b78265994b83">
 
 # Setting up as a service
 
