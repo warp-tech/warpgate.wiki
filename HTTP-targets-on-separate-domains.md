@@ -8,14 +8,4 @@ For optimal results, you want to host Warpgate on a common higher-level domain (
 
 # Linking a target to a domain
 
-Set the `http.external_host` property on the target config:
-
-```diff
-  - name: gitlab
-    allow_roles:
-      - "warpgate:admin"
-      - qa
-    http:
-      url: http://10.0.0.2
-+     external_host: gitlab.wg.acme.inc
-```
+Set the `Bind to a domain` property in the target config.
