@@ -6,9 +6,9 @@ This page explains the process of adding a new SSH target host to Warpgate and a
 
 Warpgate has its own set of SSH keys which the target host must trust in order for connections to work.
 
-You can view these keys on the _SSH_ page of the Admin UI, or via the `warpgate client-keys` CLI command:
+You can view these keys on the `Config` -> `SSH keys` page of the Admin UI, or via the `warpgate client-keys` CLI command:
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/177407816-4b055316-6a46-476b-8ad7-e00cbb173dec.png">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/04dc9570-2e93-40f2-88e7-5c6504714f59">
 
 
 ```
@@ -35,19 +35,19 @@ Although not recommended, you can use a password to authenticate against a targe
 
 [Log into the Warpgate admin UI](https://github.com/warp-tech/warpgate/wiki/Accessing-the-admin-UI) and navigate to `Config` > `Targets` > `Add target` and give the new target a name:
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/189963201-e1acde8a-33e9-48d7-b9b2-691f961f23e1.png">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/0952299a-9dde-464c-8005-26aaf2da428f">
 
 Fill out the connection and authentication info and click `Update configuration`, for example:
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/189963475-2a4f2a4c-a2ce-4525-abe9-57acc23940d6.png">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/c5e01543-a94f-4e25-93a7-dfb3ec5303d9">
 
 The target should show up on the Warpgate homepage for users that are allowed to access it: 
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/189963668-da83da12-c128-4e81-b44b-4e1b6f3a9175.png">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/ba5a470a-975d-4f85-878b-6f1c0b8a994a">
 
 Users will be able to click the entry to obtain connection instructions:
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/189963704-7d5796e8-4152-47db-bd62-2017e8bfef0d.png">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/68f2cb5c-2626-4c56-b46a-98d33faf8624">
 
 # Client setup
 
@@ -80,11 +80,11 @@ From this point on, you can use this as a normal SSH connection, including SFTP 
 
 While your SSH session is running, you'll be able to see its status in the Admin UI: 
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/189964736-37ff8ad7-0914-49e5-b6ad-294842523a19.png">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/ead7e880-04d8-4ab0-b16f-3c16e6b3ce0e">
 
 Click the shell session entry in the _Recordings_ section for a live view and replay of the terminal session:
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/177408609-8fd3dbe9-f5b2-4c16-9599-1e57d07fb03f.png">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/0e0142d0-5703-45c7-8005-180e5e5824b4">
 
 
 # Up next
