@@ -27,10 +27,6 @@ The keys are listed in the order of preference. Copy one of them and paste it at
 
 Although not recommended, you can use a password to authenticate against a target instead.
 
-> _Isn't storing plaintext passwords unsafe_? 
-> 
-> It's not as long as the config file itself is secure. Warpgate automatically locks down the config file permissions to the bare minimum required.
-
 # Connection setup
 
 [Log into the Warpgate admin UI](https://github.com/warp-tech/warpgate/wiki/Accessing-the-admin-UI) and navigate to `Config` > `Targets` > `Add target` and give the new target a name:
