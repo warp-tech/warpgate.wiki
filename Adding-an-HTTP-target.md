@@ -4,7 +4,7 @@ This page explains the process of adding a new HTTP target host to Warpgate and 
 
 [Log into the Warpgate admin UI](https://github.com/warp-tech/warpgate/wiki/Accessing-the-admin-UI) and navigate to `Config` > `Targets` > `Add target` and give the new HTTP target a name:
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/189968286-5ceef643-25c5-49e2-9895-360cfce61a9f.png">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/65ec9ea0-6294-48ca-ada0-00351a85458d">
 
 Fill out the configuration:
 
@@ -15,11 +15,11 @@ Fill out the configuration:
 
 Example:
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/189969585-623bbe28-deb6-4884-bcb6-df38d46d372a.png">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/486d0b53-a061-47fb-b901-c29f9e3206fe">
 
 The target should show up on the Warpgate's homepage:
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/189970415-01f48fcb-b0cf-4323-9346-1cdf9000ceb7.png">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/8a3b036a-c3ff-4720-9255-79b5da6c1c53">
 
 # Accessing the target
 
@@ -35,8 +35,7 @@ You can also find a copyable URL in the _Targets_ section of the admin UI:
 
 While the target is active, Warpgate will pass-through all HTTP traffic in this session straight to it. You can return back to the homepage by manually navigating to `/@warpgate`, or by using the injected session menu (shown below). The menu button can be dragged around to stay out of the way and will remember its location.
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/177399700-45131120-abe8-4868-b797-1636c9006b7c.png">
-
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/65c3604a-173c-43bb-9ec9-59ae29578d75">
 
 # Up next
 
