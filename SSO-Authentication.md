@@ -155,7 +155,7 @@ Users are linked to their SSO accounts based on their email. If the SSO provider
 
 To link a user to SSO, click `Add SSO` in the credentials section, and then (optionally) set SSO as the only accepted credential type for HTTP connections.
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/190000970-70a63709-7cf3-41a9-a445-ef18b21690d0.png">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/4644395c-4325-44db-85de-5da0470f1aa7">
 
 Here, we've also set SSO to be the only allowed login credential for HTTP auth, and have set SSH to use out-of-band web authentication. 
 
@@ -164,15 +164,17 @@ Here, we've also set SSO to be the only allowed login credential for HTTP auth, 
 ```
 ❯ ssh cwilde:tnt@warpgate.acme.inc -p 2222   
 ----------------------------------------------------------------
-Warpgate authentication: please open https://warpgate.acme.inc:8888/@warpgate#/login/31282192-ad29-4fa7-bdc2-5b481d531e58 in your browser
+Warpgate authentication: please open https://warpgate.acme.inc/@warpgate#/login/31282192-ad29-4fa7-bdc2-5b481d531e58 in your browser
+
+Make sure you're seeing this security key: E E 0 5
 ----------------------------------------------------------------
 
 (cwilde:tnt@warpgate.acme.inc) Press Enter when done: 
 ```
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/183523588-1d77bd16-dbc0-4b6a-95bf-16a1a64d0aca.png">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/8e4e94a2-0e6e-40a6-a550-eb45b298cf0a">
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/183523841-5814116c-8574-45fa-9d04-094c28d5cf0b.png">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/f4a3b16f-1a3d-4169-80b7-d3e3360dc89c">
 
 ## Setting roles via SSO (⚠️ v0.10+)
 
