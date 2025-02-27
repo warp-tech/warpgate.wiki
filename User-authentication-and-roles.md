@@ -4,7 +4,7 @@ In the [previous example](Adding-an-SSH-target), we've reused the Warpgate's `ad
 
 [Log into the Warpgate admin UI](https://github.com/warp-tech/warpgate/wiki/Accessing-the-admin-UI) and navigate to `Config` > `Users` > `admin`, delete the old password and click `Add password` to add a new one. 
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/189997150-7cfb9721-69e0-4083-b2a8-5c06d92f2282.png">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/c38d1c73-73f2-4199-93c8-85dba0413c5d">
 
 Users can also manage their own password by clicking their username in the top right corner. This can be globally disabled via `Config` > `Global parameter`.
 
@@ -18,7 +18,7 @@ ssh-ed25519 AAAAC...bD4I
 
 * Click `Add public key` and paste it:
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/189997284-273478eb-634e-4cc9-8ad8-5d9d2a5f8df4.png">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/466a509b-88e2-4b1a-a1e6-5c9e7a2064ad">
 
 # Requiring multiple authentication factors
 
@@ -26,7 +26,7 @@ Warpgate can require a client to present both a public key and a password.
 
 * In the `Auth policy` > `SSH` section, uncheck `Any credential` and select both `Password` and `Key`:
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/161476/189997437-8cba652c-7ff4-43f4-83fc-9ec6492ab351.png">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/60e3e8cc-0892-453a-b866-20033c4c8988">
 
 # Using roles to assign access
 
