@@ -1,5 +1,9 @@
 <img src="https://raw.githubusercontent.com/warp-tech/warpgate/main/.github/readme/brand-dark.svg" width="300" />
 
+> [!NOTE]  
+> The docs have moved to https://warpgate.null.page/docs/
+
+
 ## Start here
 
 * [[Getting started]]
